@@ -1,0 +1,10 @@
+# Firebase & Environment Secrets
+.env
+.env.local
+firebase-debug.log
+.firebase/
+
+# Build folders
+dist/
+build/
+node_modules/
